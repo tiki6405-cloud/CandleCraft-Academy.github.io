@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CandleCraft Academy</title>
+    <link rel="stylesheet" href="style_zapisats.css">
+    <script src="scrirt.js"></script>
+</head>
+<body>
+    <header>
+        <img src="логотип.png" class="logo">
+        <nav>
+            <ul>
+                <li><a href="index_glavnaya.html">Главная</a></li>
+                <li><a href="index_zapisatsa.html">Записаться</a></li>
+                <li><a href="index_master.html">Мастер-классы</a></li>
+                <li><a href="index_otzivi.html">Отзывы</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="form-section">
+                <h2>Записаться на мастер-класс</h2>
+                <input type="text" placeholder="ФИО" required>
+                <input type="text" placeholder="Email" required>
+                <input type="text" placeholder="Телефон" required>
+                <select required>
+                    <option value="" disabled selected>Выберите мастер-класс</option>
+                    <option value="Романтика в баночке">Романтика в баночке</option>
+                    <option value="Нежность небес">Нежность небес</option>
+                    <option value="Весеннее вдохновение">Весеннее вдохновение</option>
+                    <option value="Лавандовые мечты">Лавандовые мечты</option>
+                    <option value="Летняя простота">Летняя простота</option>
+                    <option value="Цветочная симфония">Цветочная симфония</option>
+                </select>
+                <input type="date" placeholder="Дата мастер-класса" required>
+                <input type="time" placeholder="Время мастер-класса" required>
+                <button>Записаться</button>
+            </div>
+        </div>
+        
+    </main>
+    <footer>
+        <p>
+            <a href="#" onclick="openMap()">г. Оренбург, ул. Советская, д. 12</a> | 
+            <a href="mailto:info@candlecraftacademy.ru">info@candlecraftacademy.ru</a> | 
+            <a href="tel:+74957654321">Контакты: +7 (495) 765-43-21</a>
+        </p>
+        <div class="social-media">
+            &copy; 2024 CandleCraft Academy
+        </div>
+    </footer>
+    
+    <script>
+    function openMap() {
+        window.open('https://www.google.com/maps?q=г.+Оренбург,+ул.+Советская,+д.+12', '_blank');
+    }
+    </script>
+      <script>
+       document.querySelector('button').addEventListener('click', function(event) {
+
+    const inputs = document.querySelectorAll('.form-section input');
+    let valid = true;
+    const emailInput = inputs[1];
+
+    inputs.forEach(function(input) {
+        if (input.value.trim() === '') {
+            valid = false;
+            input.style.borderColor = 'red'; 
+        } else {
+            input.style.borderColor = ''; 
+        }
+    });
+
+  
+    if (!emailInput.value.includes('@')) {
+        valid = false;
+        emailInput.style.borderColor = 'red'; 
+        alert('Ошибка: Email должен содержать символ "@"');
+    } else {
+        emailInput.style.borderColor = '';
+    }
+
+   
+    if (valid) {
+        alert('Форма успешно отправлена!');
+        
+    } else {
+        alert('Пожалуйста, заполните все поля корректно.');
+        event.preventDefault();
+    }
+});
+
+      </script>
+</body>
+</html>

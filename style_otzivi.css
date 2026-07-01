@@ -1,0 +1,121 @@
+body {
+    background-color: #E3DED8;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: auto;
+
+}
+.logo {
+    font-family: JejuGothic;
+    width: auto;
+    height: 50px;
+    position: absolute; 
+
+
+}
+header {
+    
+    background: #D9D9D9;
+    padding: 1px 0;
+    position: center;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    word-spacing: 50px;
+}
+nav ul {
+    list-style-type: none;
+    padding-left: 50%;
+}
+
+nav ul li {
+    display: inline; 
+    margin-right: 40px;
+}
+
+nav a {
+    color: black; 
+    text-decoration: none; 
+}
+
+nav img {
+    width: 15px; 
+    height: auto; 
+}
+footer {
+    background: #D9D9D9;
+    text-align: center;
+    font-size: 18px; 
+    position: absolute;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: 80px;
+}
+
+
+
+
+a {
+    color: #000000;
+    text-decoration:none;
+}
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            margin-top: 50px;
+            font-size: 15px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .review-card {
+            border: 1px solid #000000;
+            background: #fffdfd;
+            padding: 20px;
+            margin-bottom: 20px;
+            width: 80%;
+            max-width: 600px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .user-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .user-name {
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .rating {
+            display: flex;
+            align-items: center;
+        }
+        .star {
+            color: gold;
+            font-size: 18px;
+            margin-right: 5px;
+        }
+        .review-text {
+            margin-bottom: 10px;
+        }
+        .add-review {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .add-review button {
+            padding: 10px 20px;
+            background-color: #D77273;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+     
